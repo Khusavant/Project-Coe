@@ -109,7 +109,7 @@
                 The festival is characterized by people throwing vibrant colored powders at each other, dancing, and
                 enjoying festive foods. It is a time of joy, unity, and renewal.
             </p>
-            <img src="holi_intro.jpg" alt="Holi Celebration">
+            <img src="holicele.jpg" alt="Holi Celebration">
         </div>
 
         <div class="section cultural">
@@ -172,7 +172,7 @@
                 <p style="font-size: 40px;">Have any questions or need more information? Reach out to us using the form
                     below:</p>
 
-                <form action="_________" method="POST">
+                <form id="contact-form">
                     <div class="form-group">
                         <label for="name">Full Name</label>
                         <input type="text" id="name" name="name" required placeholder="Enter your full name">
@@ -187,7 +187,8 @@
                             placeholder="Write your message here..."></textarea>
                     </div>
                     <div class="form-group">
-                        <input type="submit" value="Send Message">
+                        <input type="submit" value="Preview Message">
+                        <p id="contact-result" role="status"></p>
                     </div>
                 </form>
             </div>
@@ -221,6 +222,12 @@
 
         </footer>
 
+<script>
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+        event.preventDefault();
+        document.getElementById('contact-result').textContent = 'Message preview complete. This demo does not send messages.';
+    });
+</script>
 </body>
 
 </html>
